@@ -1,7 +1,7 @@
 #include <iostream>
 #include <string>
 using namespace std;
-class Employee
+class Employee 
 {
 private:
 int empId;
